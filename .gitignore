@@ -1,0 +1,5 @@
+# generated build artifacts stay out of the snapshot
+build/out/
+__pycache__/
+*.tar.gz
+out/
